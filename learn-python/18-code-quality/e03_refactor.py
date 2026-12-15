@@ -1,10 +1,18 @@
 
-def convert(n):
-    return n * 3 + 1
+def convert(number):
+    multiplier = 3
+    offset = 1
+    return number * multiplier + offset
 
 
-for n, expected in [(0, 1), (2, 7), (4, 13)]:
-    assert convert(n) == expected
+test_cases = [
+    (0, 1),
+    (2, 7),
+    (4, 13),
+]
+
+for number, expected in test_cases:
+    assert convert(number) == expected
 
 print(convert(2))
 print(convert(4))
