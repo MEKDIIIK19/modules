@@ -1,9 +1,21 @@
-n = 10
-total = 0
+def parse(text):
+    try:
+        return int(text)
+    except ValueError:
+        return None
 
-for i in range(1, n + 1):
-    if i % 2 == 0:
-        print(i)
-        total += i
 
-print(total)
+def main():
+    for i in range(2):
+        line = input()
+
+        number = parse(line)
+
+        if number is not None:
+            print(number * 2)
+        else:
+            print("Not a number")
+
+
+if __name__ == "__main__":
+    main()

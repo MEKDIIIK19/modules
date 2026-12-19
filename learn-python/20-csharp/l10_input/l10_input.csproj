@@ -1,0 +1,34 @@
+﻿using System;
+
+class Program
+{
+    static int? Parse(string text)
+    {
+        try
+        {
+            return int.Parse(text);
+        }
+        catch (FormatException)
+        {
+            return null;
+        }
+    }
+
+    static void Main()
+    {
+        for (int i = 0; i < 2; i++)
+        {
+            string line = Console.ReadLine() ?? "";
+            int? n = Parse(line);
+
+            if (n == null)
+            {
+                Console.WriteLine("Not a number");
+            }
+            else
+            {
+                Console.WriteLine(n * 2);
+            }
+        }
+    }
+}
