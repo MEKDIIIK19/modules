@@ -1,13 +1,16 @@
-n = 6
 
-total = 0
+def parse(text):
+    try:
+        return int(text)
+    except ValueError:
+        return None
 
-for i in range(1, n + 1):
 
-    if i % 2 == 0:
+for _ in range(2):
+    line = input()
+    n = parse(line)
 
-        print("Even number:", i)
-
-        total = total + i
-
-print("The sum of even numbers is:", total)
+    if n is None:
+        print("Not a number")
+    else:
+        print(n * 2)
