@@ -5,4 +5,23 @@ print("4. Divide")
 print("0. Exit")
 
 choice = input("Choose an option: ")
-print("You chose:", choice)
+
+if choice in ["1", "2", "3", "4"]:
+    a = float(input("Enter first number: "))
+    b = float(input("Enter second number: "))
+
+    if choice == "1":
+        print("Result:", a + b)
+    elif choice == "2":
+        print("Result:", a - b)
+    elif choice == "3":
+        print("Result:", a * b)
+    elif choice == "4":
+        if b != 0:
+            print("Result:", a / b)
+        else:
+            print("zero")
+elif choice == "0":
+    print("Goodbye!")
+else:
+    print("Invalid choice")
