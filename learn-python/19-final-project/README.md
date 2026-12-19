@@ -1,31 +1,32 @@
-# Final Python Project
+# Expense Tracker
 
-## Project Title
-My Python Final Project
+## Description
 
-## Project Description
-I will create a Python program that solves a practical problem using the Python concepts I have learned.
+A simple command-line expense tracker written in Python.
 
-## Goals
-- Practice Python programming.
-- Use variables, functions, loops, and conditional statements.
-- Work with data structures.
-- Write clean and understandable code.
+## Features
 
-## Planned Features
-1. Accept user input.
-2. Process information using Python.
-3. Display meaningful results.
-4. Handle invalid input where necessary.
+- Add expenses.
+- Validate expense amounts.
+- Calculate the total expenses.
+- Save expenses to a text file.
+- Load previously saved expenses.
+- Handle invalid input.
 
-## Technologies
-- Python 3
-- Git and GitHub
-- VS Code
+## Project Structure
 
-## Project Timeline
-1. Plan the project.
-2. Implement the program.
-3. Test and debug the code.
-4. Update the documentation.
-5. Publish the final project on GitHub.
+- `main.py` — main application and helper functions.
+- `expenses.txt` — stores saved expenses.
+- `.gitignore` — excludes files that should not be tracked.
+
+## Running the Program
+
+Run the application from the project directory:
+
+```bash
+python3 main.py
+```
+
+## Testing
+
+Record the actual test commands, results, and screenshots from your completed exercises here.
