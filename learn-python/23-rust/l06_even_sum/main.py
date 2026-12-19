@@ -1,7 +1,16 @@
-n = 10
-total = 0
-for i in range(1, n + 1):
-    if i % 2 == 0:
-        print(i)
-        total += i
-print(total)
+
+def parse(text):
+    try:
+        return int(text)
+    except ValueError:
+        return None
+
+
+for _ in range(2):
+    line = input()
+    n = parse(line)
+
+    if n is None:
+        print("Not a number")
+    else:
+        print(n * 2)
