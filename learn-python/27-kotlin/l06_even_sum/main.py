@@ -1,11 +1,16 @@
-for i in range(5):
-    print(i)
-print("--")
-i = 0
-while i < 10:
-    i += 1
-    if i % 2 == 0:
-        continue
-    if i > 7:
-        break
-    print(i)
+
+def parse(text):
+    try:
+        return int(text)
+    except ValueError:
+        return None
+
+
+for _ in range(2):
+    line = input()
+    n = parse(line)
+
+    if n is None:
+        print("Not a number")
+    else:
+        print(n * 2)
